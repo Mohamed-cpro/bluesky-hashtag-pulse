@@ -1,0 +1,13 @@
+{
+    "did": "did:plc:test",
+    "kind": "commit",
+    "commit": {
+        "operation": "create",
+        "record": {
+            "text": "good morning everyone",
+            "langs": [
+                "en"
+            ]
+        }
+    }
+}

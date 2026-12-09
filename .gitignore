@@ -1,0 +1,26 @@
+# Spark checkpoint (recreated on every run)
+checkpoints/
+
+# Recorded Bluesky posts (thousands of small files with post text)
+fallback/recorded/*
+fallback/replay/*
+!fallback/recorded/.gitkeep
+!fallback/replay/.gitkeep
+
+# Docker volume backups (large)
+nifi-volume-backup/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Spark local files
+spark-warehouse/
+metastore_db/
+derby.log
+
+# Editor and OS files
+.vscode/
+.DS_Store
+Thumbs.db

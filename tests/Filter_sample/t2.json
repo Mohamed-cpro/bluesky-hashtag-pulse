@@ -1,0 +1,13 @@
+{
+    "did": "did:plc:test",
+    "kind": "commit",
+    "commit": {
+        "operation": "create",
+        "record": {
+            "text": "python is great for ai projects #ai",
+            "langs": [
+                "en"
+            ]
+        }
+    }
+}
