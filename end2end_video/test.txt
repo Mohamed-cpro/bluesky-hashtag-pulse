@@ -1,0 +1,13 @@
+docker exec -it kafka /opt/kafka/bin/kafka-console-consumer.sh --topic bluesky-posts --bootstrap-server localhost:9092 --from-beginning
+
+
+del /q fallback\replay\*
+
+
+xcopy fallback\recorded\* fallback\replay\ /Y
+
+
+spark\run_spark.bat
+
+
+end to end test 
