@@ -1,0 +1,58 @@
+{
+  "batch_id": 31,
+  "generated_at": "2026-12-15T02:01:37.196569+00:00",
+  "window_start": "2026-12-15T04:01:00",
+  "window_end": "2026-12-15T04:02:00",
+  "words": [
+    {
+      "rank": 1,
+      "word": "art",
+      "count": 3
+    },
+    {
+      "rank": 2,
+      "word": "people",
+      "count": 3
+    },
+    {
+      "rank": 3,
+      "word": "even",
+      "count": 2
+    },
+    {
+      "rank": 4,
+      "word": "good",
+      "count": 2
+    },
+    {
+      "rank": 5,
+      "word": "make",
+      "count": 2
+    },
+    {
+      "rank": 6,
+      "word": "off",
+      "count": 2
+    },
+    {
+      "rank": 7,
+      "word": "when",
+      "count": 2
+    },
+    {
+      "rank": 8,
+      "word": "#aiイラスト",
+      "count": 1
+    },
+    {
+      "rank": 9,
+      "word": "#ai絵師さんと繋がりたい",
+      "count": 1
+    },
+    {
+      "rank": 10,
+      "word": "#ふたご座流星群",
+      "count": 1
+    }
+  ]
+}

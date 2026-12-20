@@ -22,7 +22,7 @@ from pyspark.sql.window import Window
 BOOTSTRAP = "localhost:9092"          # Spark runs on your PC, so localhost
 TOPIC = "bluesky-posts"
 STARTING_OFFSETS = "earliest"         # "earliest" replays the topic, "latest" = only new data
-CHECKPOINT = "checkpoints/bluesky"    # needed for the restart test
+CHECKPOINT = "checkpoint_backup/bluesky"    # needed for the restart test
 WINDOW_SIZE = "1 minute"
 WATERMARK = "2 minutes"
 TOP_N = 10
@@ -109,5 +109,3 @@ query = (counts.writeStream
          .option("checkpointLocation", CHECKPOINT)
          .trigger(processingTime="10 seconds")
          .start())
-
-query.awaitTermination()

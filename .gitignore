@@ -1,5 +1,5 @@
 # Spark checkpoint (recreated on every run)
-checkpoints/
+checkpoint_backup/
 
 # Recorded Bluesky posts (thousands of small files with post text)
 fallback/recorded/*
