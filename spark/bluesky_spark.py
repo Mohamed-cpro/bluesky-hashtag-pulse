@@ -109,3 +109,5 @@ query = (counts.writeStream
          .option("checkpointLocation", CHECKPOINT)
          .trigger(processingTime="10 seconds")
          .start())
+
+query.awaitTermination()
